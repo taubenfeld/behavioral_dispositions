@@ -49,7 +49,7 @@ https://www.kaggle.com/datasets/conferencerelease/alignment-of-behavioral-dispos
 
 ## Quick Start
 
-Open `behavioral_dispositions_eval.ipynb` in Google Colab and follow the
+Open `behavioral_dispositions_eval.ipynb` in Jupyter and follow the
 step-by-step instructions. You will need a
 [Google AI Studio API key](https://aistudio.google.com/apikey).
 
@@ -70,7 +70,7 @@ The notebook runs the full pipeline end-to-end:
 behavioral_dispositions/
 ├── README.md                              # This file
 ├── requirements.txt                       # pip dependencies
-├── behavioral_dispositions_eval.ipynb     # End-to-end Colab notebook
+├── behavioral_dispositions_eval.ipynb     # End-to-end Jupyter notebook
 └── src/
     ├── __init__.py                        # Package init
     ├── utils.py                           # Shared utilities
